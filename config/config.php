@@ -19,7 +19,7 @@ define('DB_NAME', $_ENV['DB_NAME']?? ' ');
 define('DB_USER', $_ENV['DB_USER']?? ' ');
 define('DB_PASS', $_ENV['DB_PASS']?? ' ');
 
-define('BASE_URL', 'http://localhost/it34adiv');
+define('BASE_URL', 'http://localhost/it34a_meya/');
 
 $user_id = "root" ?? null;
 $user_email  = "root" ?? null;
